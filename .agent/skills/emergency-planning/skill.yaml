@@ -1,0 +1,13 @@
+name: emergency-planning
+version: 1.0.0
+description: Generates custom disaster readiness plans and household supply checklists.
+framework: google-adk
+execution_mode: read_only
+
+trigger_rules:
+  intents:
+    - create_emergency_plan
+    - audit_supplies_checklist
+    - assess_regional_risks
+  required_mcp_tools:
+    - query_supplies_inventory

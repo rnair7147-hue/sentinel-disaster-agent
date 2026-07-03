@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "disaster-preparedness-service": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },      
+    "live-weather-service": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@2sio/mcp",
+          "--trial"
+      ],
+      "env": {}
+    }
+
+  }
+}

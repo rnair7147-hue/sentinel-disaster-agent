@@ -1,0 +1,13 @@
+# Python environment and cache artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local agent execution parameters (Do not upload your explicit paths)
+.agents/
+mcp_config*.json
+
+# Local private testing resources
+*inventory*.md
+*checklist*.md
